@@ -2,10 +2,10 @@
 
 [Organisaties](https://github.com/Sambalcaen/smedenvanwraak/wiki/organisaties)
 
-Gebeurtenissen
+[Gebeurtenissen](https://github.com/Sambalcaen/smedenvanwraak/wiki/gebeurtenissen)
 
-Symbolen
+[Symbolen](https://github.com/Sambalcaen/smedenvanwraak/wiki/symbolen)
 
-Items
+[Items](https://github.com/Sambalcaen/smedenvanwraak/wiki/items)
 
-Personen
+[Personen](https://github.com/Sambalcaen/smedenvanwraak/wiki/personen)
