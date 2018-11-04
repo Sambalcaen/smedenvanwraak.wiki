@@ -1,1 +1,1 @@
-Op deur [geheime kamer](https://github.com/Sambalcaen/smedenvanwraak/wiki/geheimekamer) ( [boris' muziekwinkel ](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris'-muziekwinkel-(tabaxi-cultural-centre))
+Op deur [geheime kamer](https://github.com/Sambalcaen/smedenvanwraak/wiki/geheime-kamer) ( [boris' muziekwinkel ](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris'-muziekwinkel-(tabaxi-cultural-centre))
