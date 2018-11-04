@@ -1,0 +1,1 @@
+Op deur [geheime kamer](https://github.com/Sambalcaen/smedenvanwraak/wiki/geheimekamer) ( [boris' muziekwinkel ](https://github.com/Sambalcaen/smedenvanwraak/wiki/borismuziekwinkel)
