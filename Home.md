@@ -1,4 +1,4 @@
-[Locaties](https://github.com/Sambalcaen/smedenvanwraak/wiki/Locaties)
+[Locaties]
 
 Organisaties
 
