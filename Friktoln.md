@@ -1,0 +1,1 @@
+Vernietigd / overgenomen, net als omliggende steden.
