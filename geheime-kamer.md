@@ -1,4 +1,4 @@
-Gevonden in [boris' muziekwinkel](https://github.com/Sambalcaen/smedenvanwraak/wiki/borismuziekwinkel)
+Gevonden in [boris' muziekwinkel](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris'-muziekwinkel-(tabaxi-cultural-centre))
 
 Achter kast met [eikenblad](https://github.com/Sambalcaen/smedenvanwraak/wiki/eikenblad)
 
