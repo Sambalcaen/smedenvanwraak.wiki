@@ -1,6 +1,6 @@
 [Locaties](https://github.com/Sambalcaen/smedenvanwraak/wiki/Locaties)
 
-Organisaties
+[Organisaties](https://github.com/Sambalcaen/smedenvanwraak/wiki/organisaties)
 
 Gebeurtenissen
 
