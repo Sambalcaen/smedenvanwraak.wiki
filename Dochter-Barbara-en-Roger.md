@@ -1,1 +1,2 @@
 Lid [Aardmus](https://github.com/Sambalcaen/smedenvanwraak/wiki/Aardmus)
+Ouders: [Barbara](https://github.com/Sambalcaen/smedenvanwraak/wiki/Barbara) & [Roger](https://github.com/Sambalcaen/smedenvanwraak/wiki/Roger)
