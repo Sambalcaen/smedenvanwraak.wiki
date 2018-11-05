@@ -1,5 +1,5 @@
 [Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood)
 
-[Bos](https://github.com/Sambalcaen/smedenvanwraak/wiki/bos)
+[het hoge woud](https://github.com/Sambalcaen/smedenvanwraak/wiki/het-hoge-woud)
 
 [Friktoln](https://github.com/Sambalcaen/smedenvanwraak/wiki/Friktoln)
