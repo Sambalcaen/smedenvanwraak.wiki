@@ -1,0 +1,1 @@
+Leidster van [Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood)
