@@ -1,7 +1,7 @@
-Trevorwood People (resistance)
+[Trevorwood bevolking](https://github.com/Sambalcaen/smedenvanwraak/wiki/trevorwood-bevolking) (Resistance)
 
-Aardmus
+[Aardmus](https://github.com/Sambalcaen/smedenvanwraak/wiki/Aardmus)
 
-Bad guys
+[Bad guys](https://github.com/Sambalcaen/smedenvanwraak/wiki/Bad Guys)
 
-Goden
+[Goden](https://github.com/Sambalcaen/smedenvanwraak/wiki/Goden)
