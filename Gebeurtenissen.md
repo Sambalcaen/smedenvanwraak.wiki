@@ -1,1 +1,1 @@
-Maandagfeest
+[Maandagfeest](https://github.com/Sambalcaen/smedenvanwraak/wiki/maandagfeest)
