@@ -1,5 +1,6 @@
 Merchants:
 
+[Boris](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris)
 
 
 Varia
