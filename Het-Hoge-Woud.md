@@ -1,3 +1,4 @@
-Open plek om te feesten
+[Weerwolven](https://github.com/Sambalcaen/smedenvanwraak/wiki/weerwolven) in het bos
 
-Weerwolven buiten
+
+Open plek om te feesten op [Maandagfeest](https://github.com/Sambalcaen/smedenvanwraak/wiki/maandagfeest)
