@@ -1,1 +1,1 @@
-.
+lopen in [het hoge woud](https://github.com/Sambalcaen/smedenvanwraak/wiki/het-hoge-woud)
