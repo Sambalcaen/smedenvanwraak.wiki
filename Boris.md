@@ -1,7 +1,7 @@
 Orc
 
-Lui
+[muziekwinkel](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris'-muziekwinkel-(tabaxi-cultural-centre)) : vorige woonst
 
-vroeger [muziekwinkel](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris'-muziekwinkel-(tabaxi-cultural-centre))
+[bar + muziekwinkel in bar](https://github.com/Sambalcaen/smedenvanwraak/wiki/marcel's-bar) : huidige woonst
 
-nu: [bar + muziekwinkel in bar](https://github.com/Sambalcaen/smedenvanwraak/wiki/marcel's-bar)
+
