@@ -2,6 +2,8 @@ Merchants:
 
 [Boris](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris)
 
+- [Zui & Plap](https://github.com/Sambalcaen/smedenvanwraak/wiki/Zui-en-Plap)
+
 [Barbara](https://github.com/Sambalcaen/smedenvanwraak/wiki/barbara)
 
 [marcel (+)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Marcel)
