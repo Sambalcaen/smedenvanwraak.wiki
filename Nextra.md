@@ -1,5 +1,7 @@
-Leidster van [Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood)
+[Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood) : leidster / burgemeester?
 
 fancy armor met [eikenblad](https://github.com/Sambalcaen/smedenvanwraak/wiki/eikenblad)
 
-Tweeling van ...
+[Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra) : tweelingzus
+
+[Basil](https://github.com/Sambalcaen/smedenvanwraak/wiki/basil) : bijzondere band (naar op zoek tijdens [Maandagfeest](https://github.com/Sambalcaen/smedenvanwraak/wiki/maandagfeest) , weinig ook voor iets of iemand anders
