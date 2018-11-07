@@ -1,3 +1,3 @@
 Magisch
 
-Van drinken transporteert naar andere plane of existance?
+Van drinken transporteert naar andere plane of existence?
