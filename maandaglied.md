@@ -2,7 +2,9 @@ In  trevorwoods  hart
 
 Staat  de  vreedzame  eik
 
-Die  de  steden  verbindEn  beschermt  heel  het  rijk
+Die  de  steden  verbind
+
+En  beschermt  heel  het  rijk
 
 Als  alles  teloor  gaat,  verdriet,  verdiet
 
