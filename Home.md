@@ -8,3 +8,5 @@
 
 [Items](https://github.com/Sambalcaen/smedenvanwraak/wiki/items)
 
+[Belangrijke teksten](https://github.com/Sambalcaen/smedenvanwraak/wiki/teksten)
+
