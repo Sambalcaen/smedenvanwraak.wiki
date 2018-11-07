@@ -1,1 +1,1 @@
-Vernietigd / overgenomen, net als omliggende steden.
+Vernietigd / overgenomen, net als omliggende steden door [Dontrump (god van de oorlog)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Dontrump)
