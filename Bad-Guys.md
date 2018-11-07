@@ -1,3 +1,3 @@
-Weerwolven
+[Weerwolven](https://github.com/Sambalcaen/smedenvanwraak/wiki/weerwolven)
 
-Tweeling nextra
+[Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra)
