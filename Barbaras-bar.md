@@ -1,4 +1,4 @@
-Bar van [Barbara](https://github.com/Sambalcaen/smedenvanwraak/wiki/Barbara)
+[Barbara](https://github.com/Sambalcaen/smedenvanwraak/wiki/Barbara) : eigenaar
 
 Slaapplaats voor reizigers
 
