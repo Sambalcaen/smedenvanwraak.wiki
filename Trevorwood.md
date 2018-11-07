@@ -2,6 +2,10 @@ Gebouwen
 
 [muziekwinkel / TCC (Roos en Sluwe)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris'-muziekwinkel-(tabaxi-cultural-centre))
 
+-> met [Geheime Kamer](https://github.com/Sambalcaen/smedenvanwraak/wiki/geheime-kamer)
+
+[Dochter](https://github.com/Sambalcaen/smedenvanwraak/wiki/Dochter-Barbara-en-Roger)
+
 [Barbara's Bar (Barbara)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Barbaras-bar)
 
 [Marcel's Bar (Boris)](https://github.com/Sambalcaen/smedenvanwraak/wiki/marcel's-bar)
