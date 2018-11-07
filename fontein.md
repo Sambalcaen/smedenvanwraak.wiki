@@ -1,3 +1,3 @@
 Magisch
 
-Van drinken transporteert naar andere plane of existence?
+Van drinken transporteert naar schijnbaar zelfde locatie, maar magisch met gebouwen rond de fontein die plots niet meer vervallen is
