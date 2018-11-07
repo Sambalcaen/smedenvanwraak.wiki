@@ -1,0 +1,34 @@
+23 jaar geleden viel een clan goblins de oude regenwouden ten zuidoosten van Faerun binnen. Dit dwong de Tabaxi populatie (voornamelijk handelaars) om te verhuizen. Een zwangere vrouw, Moeras met bloemen, die haar partner was verloren, trok met een deel van haar clan naar Faerun. Ze zochten naar  geschikt onderkomen, maar vonden maar weinig plaatsen waar ze hun handelskennis konden gebruiken.
+
+Uiteindelijk kwamen ze  aan een woestijn, genaamd “Het Zwaard”, deel van de Anauroch woestijn.  Hier leven nomadische Bedine groepen die zout, edelstenen & specerijen uit de woestijn halen. Hoewel de woestijn veel te warm is voor de meeste mensen, verdragen de tabaxi de warmte zeer goed en al snel ontstond een handelsvenootschap. De tabaxi settelden in Ibn Al’dhar, een bescheiden dorpje aan de zuidoostelijke rand van de woestijn. Hieruit was Trevorwood (een belangrijke hub) goed bereikbaar en Neverwinter was, na enig reizen, ook goed bereikbaar.
+
+Vlak na dat de Tabaxi daar toe kwamen, beviel Moeras van haar kind. Het was snel duidelijk dat er iets niet klopte. De baby was niet misvormd, maar eerder klein, een beetje ziekelijk, als een plant die net niet genoeg water en zonlicht heeft gekregen. Gezien de nieuwe start voor de Tabaxi in de woestijn, werd hij Woestijnroos In De Schaduw genoemd (Roos voor het gemak).
+
+De komst van de tabaxi handelaren, trok heel wat nieuwe mensen naar Ibn Al’dhar, en Roos groeide op in een groeiende stad, met andere kinderen, mensen, tabaxi, wat (half)-elfen en
+hier en daar een Gnome. Ibn Al’dhar werd 1 van de grote  toegangspoorten tot zuid Anauroch.
+
+Roos speelde mee met de kinderen, maar werd nogal snel kortademig, brak al eens een bot en werd snel ziek. Hierdoor zat hij ook vaak thuis, waar hij muziek speelde, boeken las en zijn verbeelding liet wild gaan over hoe het leven zou zijn als ontdekkingsreiziger, als hertog van een koninkrijk ver weg, als spion voor de grote koningen, … Die verbeelding nam hij daarna uiteraard weer de straat op, waar hij hele groepen kinderen mee nam in zijn verhaal. Ze trokken er  op uit in de woestijn om tegen denkbeeldige zandmonsters te vechten, ze haalden kattekwaad uit tegen de waard van de herberg die in hun hoofd dan plots de spion van ene grote magiër was. Roos vond altijd wel een leuk nieuw idee uit om op pad mee te trekken. Tot hij weer ziek werd en weer een tijd thuis zat met zijn  boeken en zijn instrumenten. Hij werd telkens ook beter met zijn muziek en begon dat ook te integreren in zijnverhalen voor de andere kinderen en het had zelfs succens bij veel volwassenen
+in verschillende herbergen. Naarmate ze ouder werden, gingen hun avonturen ook steeds verder en werden ze zwaarder. Hierdoor merkte Roos dat het toch moeilijk werd voor hem om ooit echt op avontuur te gaan, dus bezong hij zijn verhalen in
+Ibn Al’dhar en de omgeving daar rond, als bijverdienste. Hierdoor werd hij opgemerkt door de Bard’s gilde en werd hij lid (hij krieg hiervoor ene massief gouden stemsleutel), alvast handig voor wanneer hij alter echt op avontuur wil gaan.
+
+Toen hij 21 werd, stierf zijn moeder door een onbekende ziekte. Dit was uiteraard een zware klap voor Roos en hij besloot dat het tijd was om Ibn Al’dhar achter zich te laten. Al wist hij
+nog niet goed hoe hij het in godsnaam alleen ging overleven, zo’n avontuur. Wonder boven wonder, had hij gehoord dat er een tovenaar in Ibn Al’dhar was toegekomen. Hij dacht, “misschien kan die wel helpen op 1 of andere manier”. Roos ging naar de herberg en daar zat een Tiefling, die er wel wat magisch uit zag. Roos ging er recht op af en na een gezellige babbel, bracht hij zijn probleem aan.
+
+Het moet nu net lukken dat deze tovenaar, genaamd Diablo op zoek was naar een magische grot, waar een eeuwenoude schat zou liggen. In deze grot zou een artefact uit de tijd dat Anauroch nog het vruchtbare Netheril was. Er wordt beweerd dat dit zelfs van de zwakste heersers, tot het einde van hun dagen vitale, gezonde mensen maakte. Roos die zijn weg wel min of meer kent in de woestijn, stelde voor om Diablo’s gids
+te worden en samen door de woestijn te trekken, op  oorwaarde dat het artefact voor hem is.
+
+Zo gezegd zo gedaan, Diablo en Roos vertrokken enkele dagen later. Roos nam afscheid van zijn vrienden, want eenmaal hij dat artefact had, wist Roos ook dat het eindelijk zo ver was en dat hij op avontuur kon gaan. Diablo had zijn 2 ossen ondertussen beladen met voorzieningen en zo trokken Diablo, Roos en 2 ossen de woestijn in (Roos vond het een beetje raar dat die ossen absoluut mee moesten, maar hey, iedereen zijn
+ding). Ze konden het wel vinden met elkaar. Diablo was geïntereseerd in tabaxi cultuur en Roos was geïnteresseerd in de magie van Diablo. Zo leerde Diablo enkele simpele magische trucjes aan Roos. Na 8 dagen wandelen (en zoeken, Roos liet uitschijnen dat het de woestijn beter kende dan dat hij effectief deed), kwamen ze aan een grot, die Roos al altijd interessant vond, maar waar nooit iets aan te zien was. Eenmaal binnen in de grot, tekende Diablo enkele symbolen
+op de muur, prevelde wat bizarre spreuken en plots ging een geheime deur open. 
+
+Eenmaal binnen gaf Roos zijn ogen de kost, hij liep door de schatkamer en na enkele minuten, was er  1 ring (goud met een robijn, die in opmerkelijk betere staat was dan al de rest) die hem erg aantrok. Hij keek voor het eerst terug weg van de schatten om het Diablo te laten weten en te vragen of dit het artefact was. Diablo was echter ondertussen met een bizar ritueel begonnen, er kwam rook en vuur van rond hem en een portaal ging open. Het type portaal waar Roos al veel over gelezen had, dat waar Warlocks demonen uit oproepen, om vervolgens offers te brengen aan de demoon. Dit was maar een
+louche bedoeling, dus greep Roos de ring en wat goud, deed de ring aan en sprintte zo snel als hij kon de grot weer uit. Buiten sneed hij de touwen van de ossen los, nam wat proviand uit de zakken en maande hij hun aan om te vertrekken (voor ze geofferd zouden worden).
+
+Na enkele uren te lopen, verstopte hij zich en bestudeerde de ring, plots voelde hij een levenskracht door zich stromen, die hij nog nooit gevoeld had. Zijn astma leek weg, zijn benen waren niet meer zo vermoeid van het lopen, zijn lichte hoofdpijn trok
+weg. Het leek alsof hij eindelijk had wat hij nodig had om op avontuur te gaan.
+
+Eerste stop, Trevorwood, daar viel altijd wel iets te beleven, herrinerde hij van de handelsuitstappen met zijn moeder vroeger. Bovendien een veilige stad, zo had hij altijd gehoord.
+Zijn ring hielp hem wel gezond blijven, maar hij wist ook goed dat het de laatste tijd niet echt veilig meer is in het land. Oorlog, bandieten en rovers teisteren het land.
+
+Toegekomen in Trevorwood zocht hij met zijn geld uit de grot een goed onderkomen, bij voorkeur iets waar hij af en toe kon liedjes zingen, als de bekendere zangers er niet waren, om wat
+bij te verdienen (die gouden stemsleutel kwam zo nog van pas!)
