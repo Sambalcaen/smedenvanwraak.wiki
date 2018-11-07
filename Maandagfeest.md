@@ -4,4 +4,6 @@
 
 Laatste feest: 
 
-[Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra) verschijnt en neemt  [Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood) over
+[Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra) verschijnt en neemt  [Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood) over.
+
+[Sluwe](https://github.com/Sambalcaen/smedenvanwraak/wiki/Sluwe) & [Roos](https://github.com/Sambalcaen/smedenvanwraak/wiki/roos) worden KO geslagen en gevangen in [Barbara's Bar](https://github.com/Sambalcaen/smedenvanwraak/wiki/Barbaras-bar)
