@@ -1,4 +1,4 @@
-De dag dat [Feline](https://github.com/Sambalcaen/smedenvanwraak/wiki/Sluwe) [reizigers](https://github.com/Sambalcaen/smedenvanwraak/wiki/Roos), [Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood) bezoeken zal de tweeling ([Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra) ) grijpen naar de kroon. 
+De dag dat [Feline](https://github.com/Sambalcaen/smedenvanwraak/wiki/Sluwe) [reizigers](https://github.com/Sambalcaen/smedenvanwraak/wiki/Roos), [Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood) bezoeken zal de [tweeling](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra) grijpen naar de kroon. 
 In slavendom geslagen wordt, de stad van vrijheid door de pion van [Dontrump's](https://github.com/Sambalcaen/smedenvanwraak/wiki/Dontrump) zoon. 
 
 [De laatste vrije stad](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood), gaat ten onder aan het kwaad, en nu zijn ze allen gebonden. 
