@@ -4,7 +4,7 @@ In slavendom geslagen wordt, de stad van vrijheid door de pion van [Dontrump's](
 [De laatste vrije stad](https://github.com/Sambalcaen/smedenvanwraak/wiki/Trevorwood), gaat ten onder aan het kwaad, en nu zijn ze allen gebonden. 
 Tot gods elementen opnieuw worden gevonden. 
 
-In ontkenning licht de bron, de schaduw werd te lang gemeden
+In ontkenning ligt de bron, de schaduw werd te lang gemeden
 Vrede zal enkel het lichte zien, als [Hatholdir](https://github.com/Sambalcaen/smedenvanwraak/wiki/Hatholdir) wordt gesmeden. 
 
 Een halflings steen, bij Boramar, met donker elvenhout van Underdark’s zonen. 
