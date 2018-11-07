@@ -1,1 +1,1 @@
-Dontrump
+[Dontrump (god van de oorlog)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Dontrump)
