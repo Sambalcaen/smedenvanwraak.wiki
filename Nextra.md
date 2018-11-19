@@ -5,3 +5,6 @@ fancy armor met [eikenblad](https://github.com/Sambalcaen/smedenvanwraak/wiki/ei
 [Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra) : tweelingzus
 
 [Basil](https://github.com/Sambalcaen/smedenvanwraak/wiki/basil) : bijzondere band (naar op zoek tijdens [Maandagfeest](https://github.com/Sambalcaen/smedenvanwraak/wiki/maandagfeest) , weinig ook voor iets of iemand anders
+
+
+mogelijk zelfde persoon als  [Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra)
