@@ -1,4 +1,6 @@
-Andere plane of existence.
+Andere plane of existence. Allemaal planten in Felle kleuren
+
+Ga nooit allen op pad, gevaarlijke beesten
 
 ingang via verschillende portalen : gekende portaal = [fontein](https://github.com/Sambalcaen/smedenvanwraak/wiki/fontein)
 
