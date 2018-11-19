@@ -11,3 +11,6 @@ Leden
 Ex-Leden
 
 [Boris](https://github.com/Sambalcaen/smedenvanwraak/wiki/Boris) ??
+
+
+oprichting door [Weetmu](https://github.com/Sambalcaen/smedenvanwraak/wiki/Weetmu) die de fitste zonen en dochters van het land kidnapte (en daarmee op mensen hun tenen heeft getrapt!)
