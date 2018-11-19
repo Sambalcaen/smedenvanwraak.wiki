@@ -8,3 +8,5 @@ fancy armor met [eikenblad](https://github.com/Sambalcaen/smedenvanwraak/wiki/ei
 
 
 mogelijk zelfde persoon als  [Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra)
+
+Dochter [Weetur (god van de kennis)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Weetur) en onbekende mens
