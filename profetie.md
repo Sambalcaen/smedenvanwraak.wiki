@@ -12,3 +12,9 @@ Kundarak’s goudste goud al zal de greep verschonen.
 
 [Hatholdir](https://github.com/Sambalcaen/smedenvanwraak/wiki/Hatholdir) staal door mensenhand gesmede, 
 Door orcse hand bloed op de snede.
+
+
+Geschreven door [Aardmu (god van de natuur)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Aardmu)
+
+
+Kan gelezen worden door [Barr Kozak](https://github.com/Sambalcaen/smedenvanwraak/wiki/Barr-Kozak)
