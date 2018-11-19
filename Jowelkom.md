@@ -4,6 +4,10 @@ Nachtburgemeester van [Trevorwood](https://github.com/Sambalcaen/smedenvanwraak/
 
 Verwelkomt nieuwe reizigers, stuurt ze door naar [Barabara's bar](https://github.com/Sambalcaen/smedenvanwraak/wiki/barbaras-bar)
 
-Louche?
-
 Typische grote, bekende Bard
+
+Gekidnapt door handlangers van  [Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra)
+
+Gevonden in [Den of Evil](https://github.com/Sambalcaen/smedenvanwraak/wiki/Den-of-Evil) door [Sluwe](https://github.com/Sambalcaen/smedenvanwraak/wiki/Sluwe) en [Roos](https://github.com/Sambalcaen/smedenvanwraak/wiki/roos) , waar hij gemarteld werd.
+
+Meegenomen naar [Feywild](https://github.com/Sambalcaen/smedenvanwraak/wiki/Feywild) en  [Aardmu (god van de natuur)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Aardmu) (die hem kent en fan is)
