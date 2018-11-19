@@ -5,4 +5,7 @@ oprichter [Aardmus](https://github.com/Sambalcaen/smedenvanwraak/wiki/Aardmus)
 
 Weet veel, maar niet alles (splits kennis op)
 
-[Aardmus](https://github.com/Sambalcaen/smedenvanwraak/wiki/Aardmus) als beschermers van negatieve zaken die de wereld van zijn moeder aantasten
+Triestige aura
+
+grote bibliotheek in boomhut
+
