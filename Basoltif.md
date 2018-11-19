@@ -1,0 +1,1 @@
+Meatshield : Queeste "red Nextra", level 12 Gloom Stalker Ranger
