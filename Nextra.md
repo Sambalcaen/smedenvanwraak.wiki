@@ -10,3 +10,6 @@ fancy armor met [eikenblad](https://github.com/Sambalcaen/smedenvanwraak/wiki/ei
 mogelijk zelfde persoon als  [Deandra](https://github.com/Sambalcaen/smedenvanwraak/wiki/Deandra)
 
 Dochter [Weetur (god van de kennis)](https://github.com/Sambalcaen/smedenvanwraak/wiki/Weetur) en onbekende mens
+
+
+Gekidnapt (?) tijdens [Maandagfeest](https://github.com/Sambalcaen/smedenvanwraak/wiki/maandagfeest) , kleding gevonden in [Den of Evil](https://github.com/Sambalcaen/smedenvanwraak/wiki/Den-of-Evil)
